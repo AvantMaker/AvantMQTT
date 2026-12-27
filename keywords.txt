@@ -1,0 +1,249 @@
+# Syntax Coloring Map For AvantMQTT
+# Format: <keyword><TAB><KEYWORD1|KEYWORD2|KEYWORD3|LITERAL1|LITERAL2>
+
+#######################################
+# Datatypes (KEYWORD1)
+#######################################
+
+AvantMQTT	KEYWORD1
+AvantMQTTInterface	KEYWORD1
+Connection	KEYWORD1
+Publisher	KEYWORD1
+Publish	KEYWORD1
+Subscriber	KEYWORD1
+SubscribedMessageListener	KEYWORD1
+BasicClient	KEYWORD1
+Client	KEYWORD1
+Server	KEYWORD1
+BridgeHook	KEYWORD1
+Bridge	KEYWORD1
+BridgedServer	KEYWORD1
+RetainedStore	KEYWORD1
+RetainedReceiver	KEYWORD1
+SessionRegistry	KEYWORD1
+SessionMessageReceiver	KEYWORD1
+Packet	KEYWORD1
+IncomingPacket	KEYWORD1
+OutgoingPacket	KEYWORD1
+ClientSocketInterface	KEYWORD1
+ClientSocketProxy	KEYWORD1
+ClientSocket	KEYWORD1
+ClientWrapper	KEYWORD1
+ServerSocketInterface	KEYWORD1
+ServerSocket	KEYWORD1
+ServerSocketProxy	KEYWORD1
+ServerSocketMux	KEYWORD1
+SocketOwner	KEYWORD1
+
+#######################################
+# Structures, typedefs and public members (KEYWORD3)
+#######################################
+
+ConnectReturnCode	KEYWORD3
+BridgeStats	KEYWORD3
+Subscription	KEYWORD3
+SubscriptionId	KEYWORD3
+MessageCallback	KEYWORD3
+WillData	KEYWORD3
+ServerSubscription	KEYWORD3
+IncomingPublish	KEYWORD3
+QueuedMessage	KEYWORD3
+Session	KEYWORD3
+Entry	KEYWORD3
+MirrorSubscription	KEYWORD3
+MirrorOwner	KEYWORD3
+QueueEntry	KEYWORD3
+Fingerprint	KEYWORD3
+host	KEYWORD3
+port	KEYWORD3
+client_id	KEYWORD3
+username	KEYWORD3
+password	KEYWORD3
+will	KEYWORD3
+clean_session	KEYWORD3
+reconnect_interval_millis	KEYWORD3
+connected_callback	KEYWORD3
+disconnected_callback	KEYWORD3
+connection_failure_callback	KEYWORD3
+keep_alive_tolerance_millis	KEYWORD3
+socket_timeout_millis	KEYWORD3
+retained_store	KEYWORD3
+sessions	KEYWORD3
+bridge	KEYWORD3
+in_count	KEYWORD3
+out_count	KEYWORD3
+
+#######################################
+# Methods and functions (KEYWORD2)
+#######################################
+
+begin	KEYWORD2
+loop	KEYWORD2
+stop	KEYWORD2
+connected	KEYWORD2
+disconnect	KEYWORD2
+connect	KEYWORD2
+publish	KEYWORD2
+publish_P	KEYWORD2
+begin_publish	KEYWORD2
+subscribe	KEYWORD2
+unsubscribe	KEYWORD2
+topic_matches	KEYWORD2
+subscription_matches	KEYWORD2
+is_valid_topic_filter	KEYWORD2
+get_topic_element	KEYWORD2
+get_subscription_pattern	KEYWORD2
+get_subscription	KEYWORD2
+take_subscriptions	KEYWORD2
+adopt_subscriptions	KEYWORD2
+first_subscription	KEYWORD2
+write	KEYWORD2
+write_P	KEYWORD2
+write_u8	KEYWORD2
+write_u16	KEYWORD2
+write_string	KEYWORD2
+write_header	KEYWORD2
+write_from_client	KEYWORD2
+write_zero	KEYWORD2
+send	KEYWORD2
+read_u8	KEYWORD2
+read_u16	KEYWORD2
+read_string	KEYWORD2
+ignore	KEYWORD2
+peek	KEYWORD2
+read	KEYWORD2
+available	KEYWORD2
+flush	KEYWORD2
+abort	KEYWORD2
+get_client	KEYWORD2
+accept_client	KEYWORD2
+get_type	KEYWORD2
+get_flags	KEYWORD2
+is_valid	KEYWORD2
+is_malformed	KEYWORD2
+normalize_qos	KEYWORD2
+is_valid_qos	KEYWORD2
+get_remaining_size	KEYWORD2
+on_connect	KEYWORD2
+on_disconnect	KEYWORD2
+on_connected	KEYWORD2
+on_disconnected	KEYWORD2
+on_subscribe	KEYWORD2
+on_unsubscribe	KEYWORD2
+on_message	KEYWORD2
+on_retained_store_full	KEYWORD2
+on_extra_message	KEYWORD2
+on_message_too_big	KEYWORD2
+auth	KEYWORD2
+set_credentials	KEYWORD2
+clear_credentials	KEYWORD2
+set_bridge_hook	KEYWORD2
+route_message	KEYWORD2
+get_print	KEYWORD2
+get_client_id	KEYWORD2
+deliver_retained	KEYWORD2
+deliver_queued	KEYWORD2
+deliver	KEYWORD2
+store	KEYWORD2
+deliver_matching	KEYWORD2
+clear	KEYWORD2
+count	KEYWORD2
+dropped_count	KEYWORD2
+save	KEYWORD2
+has	KEYWORD2
+take	KEYWORD2
+erase	KEYWORD2
+attach	KEYWORD2
+detach	KEYWORD2
+replay	KEYWORD2
+enqueue	KEYWORD2
+sweep	KEYWORD2
+add_bridged_client	KEYWORD2
+remove_bridged_client	KEYWORD2
+clear_bridged_clients	KEYWORD2
+is_bridged	KEYWORD2
+add_exclude_filter	KEYWORD2
+remove_exclude_filter	KEYWORD2
+clear_exclude_filters	KEYWORD2
+is_excluded	KEYWORD2
+set_prefix	KEYWORD2
+get_prefix	KEYWORD2
+get_stats	KEYWORD2
+reset_stats	KEYWORD2
+ext_connected	KEYWORD2
+outgoing_queue_count	KEYWORD2
+set_bridge_prefix	KEYWORD2
+get_bridge_prefix	KEYWORD2
+bridge_connected	KEYWORD2
+get_bridge_stats	KEYWORD2
+reset_bridge_stats	KEYWORD2
+hook_message	KEYWORD2
+hook_subscribe	KEYWORD2
+hook_unsubscribe	KEYWORD2
+hook_client_disconnected	KEYWORD2
+
+#######################################
+# Constants (LITERAL1)
+#######################################
+
+# Compile-time configuration in config.h
+AVANTMQTT_MAX_TOPIC_SIZE	LITERAL1
+AVANTMQTT_MAX_MESSAGE_SIZE	LITERAL1
+AVANTMQTT_MAX_CLIENT_ID_SIZE	LITERAL1
+AVANTMQTT_MAX_USERPASS_SIZE	LITERAL1
+AVANTMQTT_MAX_SUBSCRIPTIONS_PER_PACKET	LITERAL1
+AVANTMQTT_MAX_PACKET_SIZE	LITERAL1
+AVANTMQTT_OUTGOING_BUFFER_SIZE	LITERAL1
+AVANTMQTT_UNBUFFERED	LITERAL1
+AVANTMQTT_EXTRA_CONNECT_METHODS	LITERAL1
+AVANTMQTT_DEBUG	LITERAL1
+AVANTMQTT_DEBUG_TRACE_FUNCTIONS	LITERAL1
+AVANTMQTT_MAX_CLIENTS	LITERAL1
+AVANTMQTT_MAX_PENDING_ACKS	LITERAL1
+AVANTMQTT_PUBLISHER_DEDUP_SIZE	LITERAL1
+AVANTMQTT_MAX_ROUTED_PAYLOAD	LITERAL1
+AVANTMQTT_MAX_WILL_PAYLOAD_SIZE	LITERAL1
+AVANTMQTT_MAX_RETAINED_MESSAGES	LITERAL1
+AVANTMQTT_MAX_RETAINED_PAYLOAD_SIZE	LITERAL1
+AVANTMQTT_MAX_PERSISTENT_SESSIONS	LITERAL1
+AVANTMQTT_MAX_SESSION_QUEUE	LITERAL1
+AVANTMQTT_MAX_QUEUED_PAYLOAD	LITERAL1
+AVANTMQTT_SESSION_TTL_MILLIS	LITERAL1
+AVANTMQTT_SESSION_SWEEP_INTERVAL_MILLIS	LITERAL1
+AVANTMQTT_QUEUE_QOS0	LITERAL1
+AVANTMQTT_BRIDGE_QOS	LITERAL1
+AVANTMQTT_MAX_PREFIX_SIZE	LITERAL1
+AVANTMQTT_DEDUP_WINDOW_SIZE	LITERAL1
+AVANTMQTT_BRIDGE_QUEUE_SIZE	LITERAL1
+AVANTMQTT_MAX_BRIDGE_PAYLOAD	LITERAL1
+AVANTMQTT_BRIDGE_DRAIN_PER_LOOP	LITERAL1
+AVANTMQTT_BRIDGE_MAX_BRIDGED	LITERAL1
+AVANTMQTT_BRIDGE_MAX_EXCLUDES	LITERAL1
+AVANTMQTT_BRIDGE_MAX_MIRROR_SUBS	LITERAL1
+AVANTMQTT_BRIDGE_MAX_MIRROR_OWNERS	LITERAL1
+
+# ConnectReturnCode values
+CRC_ACCEPTED	LITERAL1
+CRC_UNACCEPTABLE_PROTOCOL_VERSION	LITERAL1
+CRC_IDENTIFIER_REJECTED	LITERAL1
+CRC_SERVER_UNAVAILABLE	LITERAL1
+CRC_BAD_USERNAME_OR_PASSWORD	LITERAL1
+CRC_NOT_AUTHORIZED	LITERAL1
+CRC_UNDEFINED	LITERAL1
+
+# Packet::Type values
+ERROR	LITERAL1
+CONNECT	LITERAL1
+CONNACK	LITERAL1
+PUBLISH	LITERAL1
+PUBACK	LITERAL1
+PUBREC	LITERAL1
+PUBREL	LITERAL1
+PUBCOMP	LITERAL1
+SUBSCRIBE	LITERAL1
+SUBACK	LITERAL1
+UNSUBSCRIBE	LITERAL1
+UNSUBACK	LITERAL1
+PINGREQ	LITERAL1
+PINGRESP	LITERAL1
+DISCONNECT	LITERAL1
